@@ -1,0 +1,39 @@
+body{
+    background-color: red !important;
+}
+
+.driver{
+    height: 600px;
+    background-image: url('Picture1.jpg');
+    /* background-repeat: no-repeat; */
+   background-repeat: repeat-y;
+   /* background-size: cover; */
+   background-size: contain;
+}
+
+h3{
+font-size: 30px;
+text-decoration: overline;
+
+}
+.blog{
+    margin: 20px;
+    border: 10px solid;
+    box-shadow: 10px 10px 10px bisque;
+    font-family: 'Courier New', Courier, monospace;
+}
+.second{
+    /* display: none; */
+    /* visibility: hidden; */
+}
+.incident{
+    border: 4px solid purple;
+    margin: 20px;
+    /* display:inline-block; */
+}
+.donor{
+border: 2px solid peru;
+height: 60px;
+display: inline-block;
+
+}
